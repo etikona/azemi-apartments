@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#F5F2EB;color:#171A18;font-family:var(--font-sans)}
+.eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#B08D3C}
+.glass{background:rgba(23,26,24,.45);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.18)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+.js-reveal [data-reveal]{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js-reveal [data-reveal].in{opacity:1;transform:none}
+.js-reveal [data-mask]{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--ease);transition-delay:var(--d,0s)}
+.js-reveal [data-mask].in{clip-path:inset(0)}
+@keyframes cardIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.card-in{animation:cardIn .9s var(--ease) both;animation-delay:calc(var(--i,0)*100ms)}
+.glass-light{background:rgba(245,242,235,.14);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28)}
+@media (prefers-reduced-motion:reduce){.js-reveal [data-reveal],.js-reveal [data-mask]{opacity:1;transform:none;clip-path:none}}
